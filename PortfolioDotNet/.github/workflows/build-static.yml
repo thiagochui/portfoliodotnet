@@ -2,8 +2,6 @@ name: Build Blazor portfolio for HostGator
 
 on:
   workflow_dispatch:
-  push:
-    branches: [ "main" ]
 
 jobs:
   build:
