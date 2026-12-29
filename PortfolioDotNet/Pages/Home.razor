@@ -1,0 +1,148 @@
+@page "/"
+@using Microsoft.AspNetCore.Components.Web
+
+<PageTitle>Thiago Chui — Desenvolvedor Web</PageTitle>
+<HeadContent>
+    <meta name="description" content="Portfólio de Thiago Chui. Desenvolvimento web, front-end, back-end, design e soluções digitais." />
+    <meta name="theme-color" content="#f6f5f1" />
+    <meta property="og:title" content="Thiago Chui — Desenvolvedor Web" />
+    <meta property="og:description" content="Transformando ideias em experiências digitais funcionais." />
+</HeadContent>
+
+<header class="header" id="top">
+    <a class="brand" href="#top" aria-label="Thiago Chui, início">TC<span>.</span></a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="@menuOpen" @onclick="ToggleMenu">
+        <span></span><span></span>
+    </button>
+    <nav class="nav @(menuOpen ? "nav-open" : "")" aria-label="Navegação principal">
+        <a href="#sobre" @onclick="CloseMenu">Sobre</a>
+        <a href="#servicos" @onclick="CloseMenu">Especialidades</a>
+        <a href="#projetos" @onclick="CloseMenu">Projetos</a>
+        <a href="#contato" @onclick="CloseMenu">Contato</a>
+    </nav>
+    <a class="header-cta" href="mailto:thiagochuiweb@gmail.com">Vamos conversar <span>↗</span></a>
+</header>
+
+<main>
+    <section class="hero section-wrap">
+        <div class="hero-copy">
+            <p class="eyebrow"><span class="status-dot"></span> DISPONÍVEL PARA NOVOS PROJETOS</p>
+            <h1>Olá, eu sou<br /><span>Thiago Chui.</span></h1>
+            <p class="hero-lead">Desenvolvedor web que une tecnologia, design e estratégia para criar experiências digitais úteis e bem construídas.</p>
+            <div class="hero-actions">
+                <a class="button button-dark" href="#projetos">Explorar projetos <span>↗</span></a>
+                <a class="text-link" href="#sobre">Conheça meu trabalho <span>↓</span></a>
+            </div>
+        </div>
+        <div class="hero-aside">
+            <div class="hero-mark">TC<span>.</span></div>
+            <p>WEB DEVELOPMENT<br />& DIGITAL EXPERIENCES</p>
+            <span class="hero-index">PORTFÓLIO / 2026</span>
+        </div>
+        <div class="hero-bottom">
+            <span>CURITIBA, BRASIL</span>
+            <span>FRONT-END · BACK-END · WEB DESIGN</span>
+            <a href="#sobre">ROLE PARA DESCOBRIR ↓</a>
+        </div>
+    </section>
+
+    <section class="intro section-wrap" id="sobre">
+        <div class="section-label"><span>01</span> / SOBRE</div>
+        <div class="intro-content">
+            <p class="eyebrow">TECNOLOGIA COM PROPÓSITO</p>
+            <h2>Mais do que escrever código, gosto de <em>resolver problemas.</em></h2>
+            <div class="intro-bottom">
+                <p>Sou desenvolvedor web com mais de 10 anos de experiência na criação, desenvolvimento e manutenção de sites, plataformas digitais e soluções para negócios. Minha trajetória combina desenvolvimento front-end e back-end, design, SEO técnico e atenção à experiência de quem utiliza cada produto.</p>
+                <p>Tenho interesse constante em aprender novas tecnologias e explorar formas mais inteligentes de desenvolver. Este portfólio também é um espaço para compartilhar essa evolução — incluindo meus estudos e projetos com C# e .NET.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="services section-wrap" id="servicos">
+        <div class="section-label"><span>02</span> / ESPECIALIDADES</div>
+        <div class="services-content">
+            <div class="section-heading">
+                <p class="eyebrow">O QUE EU FAÇO</p>
+                <h2>Da ideia à<br /><em>experiência digital.</em></h2>
+            </div>
+            <div class="service-list">
+                <article class="service-item"><span>01</span><div><h3>Desenvolvimento web</h3><p>Criação e manutenção de sites e aplicações com foco em estrutura, desempenho e funcionalidade.</p></div><b>↗</b></article>
+                <article class="service-item"><span>02</span><div><h3>Front-end & interfaces</h3><p>Interfaces responsivas, acessíveis e consistentes, com atenção aos detalhes visuais.</p></div><b>↗</b></article>
+                <article class="service-item"><span>03</span><div><h3>Back-end & integrações</h3><p>Lógica de aplicações, integrações, gerenciamento de conteúdo e conexão com serviços.</p></div><b>↗</b></article>
+                <article class="service-item"><span>04</span><div><h3>SEO técnico & performance</h3><p>Melhorias estruturais para facilitar a indexação, a navegação e a velocidade dos sites.</p></div><b>↗</b></article>
+            </div>
+        </div>
+    </section>
+
+    <section class="stack-section section-wrap">
+        <div class="section-label"><span>03</span> / FERRAMENTAS</div>
+        <div class="stack-content">
+            <h2>Tecnologias que fazem<br />parte da minha <em>jornada.</em></h2>
+            <div class="tech-tags">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>C#</span><span>.NET</span><span>Blazor</span><span>WordPress</span><span>PHP</span><span>Git</span><span>SEO</span><span>Figma</span><span>IA aplicada</span>
+            </div>
+            <p class="stack-note">Tecnologias e ferramentas que utilizo ou estudo continuamente. A seleção evolui junto com meus projetos.</p>
+        </div>
+    </section>
+
+    <section class="projects section-wrap" id="projetos">
+        <div class="section-label"><span>04</span> / PROJETOS</div>
+        <div class="projects-content">
+            <div class="projects-heading">
+                <div><p class="eyebrow">TRABALHOS SELECIONADOS</p><h2>Projetos com<br /><em>intenção e propósito.</em></h2></div>
+                <p>Uma seleção de experiências digitais, estudos e soluções desenvolvidas ao longo da minha trajetória.</p>
+            </div>
+            <div class="project-grid">
+                <article class="project-card project-featured">
+                    <div class="project-visual visual-one"><span class="visual-label">WEB / INSTITUCIONAL</span><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i></div><div class="mock-content"><b>IDEIAS<br />EM MOVIMENTO.</b><span></span><small>DESIGN · TECNOLOGIA · ESTRATÉGIA</small></div></div></div>
+                    <div class="project-meta"><div><h3>Website institucional</h3><p>Design de interface · Desenvolvimento front-end</p></div><span>01 / 04</span></div>
+                </article>
+                <article class="project-card">
+                    <div class="project-visual visual-two"><span class="visual-label">WEB / E-COMMERCE</span><div class="shop-card"><small>CURATED OBJECTS</small><strong>Everyday<br />essentials.</strong><span>DISCOVER THE COLLECTION ↗</span></div></div>
+                    <div class="project-meta"><div><h3>Experiência de e-commerce</h3><p>Interface · Experiência do usuário</p></div><span>02 / 04</span></div>
+                </article>
+                <article class="project-card">
+                    <div class="project-visual visual-three"><span class="visual-label">WEB / TECNOLOGIA</span><div class="dashboard"><div class="dash-side"></div><div class="dash-main"><i></i><i></i><i></i><b>OVERVIEW</b><div class="dash-bars"><span></span><span></span><span></span><span></span><span></span></div></div></div></div>
+                    <div class="project-meta"><div><h3>Dashboard conceitual</h3><p>Estudo de interface · Componentes</p></div><span>03 / 04</span></div>
+                </article>
+                <article class="project-card">
+                    <div class="project-visual visual-four"><span class="visual-label">DEVELOPMENT / .NET</span><div class="code-art"><span>01</span><b>public class</b> <strong>Portfolio</strong><br /><span>02</span> {'{'}<br /><span>03</span>&nbsp;&nbsp; <em>Build</em>( ) =&gt; <i>"Ideas"</i>;<br /><span>04</span> {'}'}</div></div>
+                    <div class="project-meta"><div><h3>PortfolioDotNet</h3><p>C# · Blazor WebAssembly · .NET</p></div><span>04 / 04</span></div>
+                </article>
+            </div>
+            <p class="projects-disclaimer">* Os cards acima são apresentações demonstrativas. Substitua por imagens, descrições e links dos projetos reais antes de divulgar como trabalhos publicados.</p>
+        </div>
+    </section>
+
+    <section class="experience section-wrap">
+        <div class="section-label"><span>05</span> / TRAJETÓRIA</div>
+        <div class="experience-content">
+            <p class="eyebrow">EXPERIÊNCIA PROFISSIONAL</p>
+            <h2>Aprendizado contínuo.<br /><em>Experiência prática.</em></h2>
+            <div class="experience-row"><span>10+ ANOS</span><div><h3>Desenvolvimento web</h3><p>Criação, evolução e manutenção de experiências digitais para diferentes necessidades e segmentos.</p></div><span>2014 — HOJE</span></div>
+            <div class="experience-row"><span>CONTÍNUO</span><div><h3>Pesquisa e novas tecnologias</h3><p>Exploração de ferramentas, automações e inteligência artificial aplicadas ao processo de desenvolvimento.</p></div><span>EM EVOLUÇÃO</span></div>
+        </div>
+    </section>
+
+    <section class="contact section-wrap" id="contato">
+        <div class="section-label"><span>06</span> / CONTATO</div>
+        <div class="contact-content">
+            <p class="eyebrow">TEM UM PROJETO EM MENTE?</p>
+            <h2>Vamos criar algo<br /><em>interessante juntos.</em></h2>
+            <a class="contact-email" href="mailto:thiagochuiweb@gmail.com">thiagochuiweb@gmail.com <span>↗</span></a>
+            <div class="contact-links"><a href="https://www.linkedin.com/in/thiagochui/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><a href="https://thiagochui.com" target="_blank" rel="noopener noreferrer">PORTFÓLIO ATUAL ↗</a><a href="mailto:thiagochuiweb@gmail.com">E-MAIL ↗</a></div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer section-wrap">
+    <a class="brand" href="#top">TC<span>.</span></a>
+    <span>© 2026 THIAGO CHUI. FEITO COM C# & .NET.</span>
+    <a href="#top">VOLTAR AO TOPO ↑</a>
+</footer>
+
+@code {
+    private bool menuOpen;
+    private void ToggleMenu() => menuOpen = !menuOpen;
+    private void CloseMenu() => menuOpen = false;
+}
